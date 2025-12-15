@@ -1,0 +1,11 @@
+[
+    {
+        "id": 1,
+        "user_id": 1,
+        "title": "Frankenstein",
+        "author": "Mary Shelley",
+        "genre": "Science fiction, Gothic fiction, Horror fiction",
+        "status": "To Read",
+        "favorite": true
+    }
+]
